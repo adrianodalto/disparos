@@ -1,0 +1,3 @@
+phone_e164,nome,consentimento,caminho_template,variavel1
++5511999999999,Teste,true,hello_world,Var1
++5511888888888,Teste2,true,hello_world,Var2
